@@ -8,9 +8,9 @@ I'm Jernej Kavka but you can call me JK. 😁
 
 I’ve been building AI-adjacent projects since the early 2010s, from Kinect games and gesture engines to Cortana bots and computer vision apps.
 
-[![GitHub](https://www.shieldcn.dev/badge/GitHub-%40jernejk-181717.png?logo=github&variant=branded&size=sm)](https://github.com/jernejk) [![X Follow](https://www.shieldcn.dev/x/follow/jernej_kavka.png?variant=branded&size=sm)](https://x.com/jernej_kavka) [![Website](https://www.shieldcn.dev/badge/Website-jkdev.me-181717.png?logo=ri%3ALuLink&variant=branded&size=sm)](https://jkdev.me) [![GitHub Followers](https://www.shieldcn.dev/github/followers/jernejk.png?variant=secondary&size=sm)](https://github.com/jernejk?tab=followers) [![GitHub Stars](https://www.shieldcn.dev/github/user-stars/jernejk.png?variant=secondary&size=sm)](https://github.com/jernejk?tab=repositories)
+[![GitHub](https://shieldcn.dev/badge/GitHub-%40jernejk-181717.svg?logo=github&variant=branded&size=sm)](https://github.com/jernejk) [![X Follow](https://shieldcn.dev/x/follow/jernej_kavka.svg?variant=branded&size=sm)](https://x.com/jernej_kavka) [![Website](https://shieldcn.dev/badge/Website-jkdev.me-181717.svg?logo=ri%3ALuLink&variant=branded&size=sm)](https://jkdev.me) [![GitHub Followers](https://shieldcn.dev/github/followers/jernejk.svg?variant=secondary&size=sm)](https://github.com/jernejk?tab=followers) [![GitHub Stars](https://shieldcn.dev/github/user-stars/jernejk.svg?variant=secondary&size=sm)](https://github.com/jernejk?tab=repositories) [![Profile views](https://komarev.com/ghpvc/?username=jernejk&label=views&color=0e75b6&style=flat)](https://github.com/jernejk)
 
-![Microsoft AI MVP](https://www.shieldcn.dev/badge/Microsoft-AI_MVP-0078D4.png?logo=microsoft&variant=branded&size=sm) ![Agentic AI](https://www.shieldcn.dev/badge/AI-Agentic_AI-8b5cf6.png?logo=openai&variant=branded&size=sm) ![Azure AI Foundry](https://www.shieldcn.dev/badge/Azure-AI_Foundry-0078D4.png?logo=microsoftazure&variant=branded&size=sm) ![.NET Developer](https://www.shieldcn.dev/badge/.NET-Developer-512BD4.png?logo=dotnet&variant=branded&size=sm) ![EF Core](https://www.shieldcn.dev/badge/EF-Core-512BD4.png?logo=dotnet&variant=branded&size=sm) ![OpenAI Codex](https://www.shieldcn.dev/badge/OpenAI-Codex-412991.png?logo=openai&variant=branded&size=sm)
+[![Microsoft AI MVP](https://shieldcn.dev/badge/Microsoft-AI_MVP-0078D4.svg?logo=microsoft&variant=branded&size=sm)](https://mvp.microsoft.com/en-US/MVP/profile/a20a7792-5c01-eb11-a815-000d3a8ccaf5) [![Agentic AI](https://shieldcn.dev/badge/AI-Agentic_AI-8b5cf6.svg?logo=openai&variant=branded&size=sm)](https://developers.openai.com/api/docs/guides/agents) [![Microsoft Foundry](https://shieldcn.dev/badge/Microsoft-Foundry-0078D4.svg?logo=microsoftazure&variant=branded&size=sm)](https://azure.microsoft.com/en-us/products/ai-foundry/) [![.NET Developer](https://shieldcn.dev/badge/.NET-Developer-512BD4.svg?logo=dotnet&variant=branded&size=sm)](https://dotnet.microsoft.com/) [![EF Core](https://shieldcn.dev/badge/EF-Core-512BD4.svg?logo=dotnet&variant=branded&size=sm)](https://learn.microsoft.com/en-us/ef/core/) [![OpenAI Codex](https://shieldcn.dev/badge/OpenAI-Codex-412991.svg?logo=openai&variant=branded&size=sm)](https://openai.com/codex/)
 
 - 💻 I currently work at SSW - check out my other profile: https://www.ssw.com.au/people/jk
 - 🔭 I’m currently working on teaching and learning various AI communities in Brisbane as a volunteer organiser and presenter
@@ -40,9 +40,6 @@ I’ve been building AI-adjacent projects since the early 2010s, from Kinect gam
     <img alt="JK's GitHub Top Languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=jernejk&theme=dark&layout=compact">
   </picture>
 </a>
-
-[![Profile views](https://komarev.com/ghpvc/?username=jernejk&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/jernejk)
-
 
 ## Demo people remember
 
