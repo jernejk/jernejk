@@ -8,6 +8,10 @@ I'm Jernej Kavka but you can call me JK. 😁
 
 I’ve been building AI-adjacent projects since the early 2010s, from Kinect games and gesture engines to Cortana bots and computer vision apps.
 
+[![GitHub](https://www.shieldcn.dev/badge/GitHub-%40jernejk-181717.png?logo=github&variant=branded&size=sm)](https://github.com/jernejk) [![X Follow](https://www.shieldcn.dev/x/follow/jernej_kavka.png?variant=branded&size=sm)](https://x.com/jernej_kavka) [![Website](https://www.shieldcn.dev/badge/Website-jkdev.me-181717.png?logo=ri%3ALuLink&variant=branded&size=sm)](https://jkdev.me) [![GitHub Followers](https://www.shieldcn.dev/github/followers/jernejk.png?variant=secondary&size=sm)](https://github.com/jernejk?tab=followers) [![GitHub Stars](https://www.shieldcn.dev/github/user-stars/jernejk.png?variant=secondary&size=sm)](https://github.com/jernejk?tab=repositories)
+
+![Microsoft AI MVP](https://www.shieldcn.dev/badge/Microsoft-AI_MVP-0078D4.png?logo=microsoft&variant=branded&size=sm) ![Agentic AI](https://www.shieldcn.dev/badge/AI-Agentic_AI-8b5cf6.png?logo=openai&variant=branded&size=sm) ![Azure AI Foundry](https://www.shieldcn.dev/badge/Azure-AI_Foundry-0078D4.png?logo=microsoftazure&variant=branded&size=sm) ![.NET Developer](https://www.shieldcn.dev/badge/.NET-Developer-512BD4.png?logo=dotnet&variant=branded&size=sm) ![EF Core](https://www.shieldcn.dev/badge/EF-Core-512BD4.png?logo=dotnet&variant=branded&size=sm) ![OpenAI Codex](https://www.shieldcn.dev/badge/OpenAI-Codex-412991.png?logo=openai&variant=branded&size=sm)
+
 - 💻 I currently work at SSW - check out my other profile: https://www.ssw.com.au/people/jk
 - 🔭 I’m currently working on teaching and learning various AI communities in Brisbane as a volunteer organiser and presenter
 - 🌱 I’m currently exploring agentic AI and coding-agent workflows: repo understanding, tool use, tests, debugging, evaluation, performance investigation and PR review using tools like OpenAI Codex
@@ -47,4 +51,3 @@ I’ve been building AI-adjacent projects since the early 2010s, from Kinect gam
 </a>
 
 <sub>Local/offline AI + MCP + Home Assistant, matching the Story Bridge colours live on stage.</sub>
-
