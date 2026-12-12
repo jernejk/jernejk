@@ -1,50 +1,31 @@
-<img src="./assets/jk-banner.png" alt="Illustrated banner of JK at a laptop: Jernej Kavka (JK), AI Architect at Avanade, Microsoft MVP (Foundry), Codex User Group Organiser" width="100%" />
+![JK riding an e-scooter along the Brisbane River at sunset, with the Story Bridge ahead](assets/brisbane-sunset.jpg)
 
-### Hi there 👋
+# G’day, I’m JK
 
-<img align="right" src="./assets/codex-pet-wave.gif" width="72" alt="Codex pet waving at guests" />
+I’m Jernej Kavka, an AI Architect at [Avanade](https://www.avanade.com/en) in Brisbane and a [Microsoft MVP for Foundry](https://mvp.microsoft.com/en-US/MVP/profile/a20a7792-5c01-eb11-a815-000d3a8ccaf5).
 
-I'm Jernej Kavka but you can call me JK. 😁
+In 2015, I built an AI agent to make me a sandwich just to win a bet. These days I build agents in .NET and test how well they can track down bugs in real code.
 
-I’ve been building AI-adjacent projects since the early 2010s, from Kinect games and gesture engines to Cortana bots and computer vision apps.
+[Blog](https://jkdev.me/) · [Talks](https://jkdev.me/speaking) · [@jernej_kavka](https://x.com/jernej_kavka) · [JK’s Arcade](https://jernejk.github.io/jk-arcade/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-%40jernejk-181717?style=flat&logo=github&logoColor=white)](https://github.com/jernejk) [![X](https://img.shields.io/badge/X-%40jernej_kavka-000000?style=flat&logo=x&logoColor=white)](https://x.com/jernej_kavka) [![Website](https://img.shields.io/badge/Website-jkdev.me-0A0A0A?style=flat&logo=googlechrome&logoColor=white)](https://jkdev.me) [![GitHub followers](https://img.shields.io/github/followers/jernejk?style=flat&logo=github&label=followers&color=24292f)](https://github.com/jernejk?tab=followers) [![GitHub stars](https://img.shields.io/github/stars/jernejk?style=flat&logo=github&label=stars&color=24292f)](https://github.com/jernejk?tab=repositories) [![Profile views](https://komarev.com/ghpvc/?username=jernejk&label=views&color=0e75b6&style=flat)](https://github.com/jernejk)
+## Try my projects
 
-[![Microsoft MVP (Foundry)](https://img.shields.io/badge/Microsoft_MVP-Foundry-0078D4?style=flat&logo=microsoft&logoColor=white)](https://mvp.microsoft.com/en-US/MVP/profile/a20a7792-5c01-eb11-a815-000d3a8ccaf5) [![Agentic AI](https://img.shields.io/badge/Agentic-AI-8B5CF6?style=flat&logo=openai&logoColor=white)](https://developers.openai.com/api/docs/guides/agents) [![Azure AI Foundry](https://img.shields.io/badge/Azure_AI-Foundry-0078D4?style=flat&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/en-us/products/ai-foundry/) [![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/) [![EF Core](https://img.shields.io/badge/EF-Core-512BD4?style=flat&logo=dotnet&logoColor=white)](https://learn.microsoft.com/en-us/ef/core/) [![OpenAI Codex](https://img.shields.io/badge/OpenAI-Codex-412991?style=flat&logo=openai&logoColor=white)](https://openai.com/codex/)
+- [**Agent harnesses in .NET**](https://github.com/jernejk/agent-harnesses-dotnet) — Give a chatbot tools and memory, then ask it to diagnose a failing service.
+- [**EF Core Bench Lab**](https://github.com/jernejk/efcore-bench-lab) — Find out why one LINQ query makes two extra trips to the database for every customer.
+- [**E-ink conference badge**](https://github.com/jernejk/eink-presenter-badge) — Wear your schedule and share your slides. Try it on a Mac before buying any hardware.
 
-- 💻 I’m an AI Architect at [Avanade](https://www.avanade.com/) in Brisbane, and a Microsoft MVP for Microsoft Foundry (Microsoft’s AI platform)
-- 🔭 I’m currently working on teaching and learning various AI communities in Brisbane as a volunteer organiser and presenter
-- 🌱 I’m currently exploring agentic AI and coding-agent workflows: repo understanding, tool use, tests, debugging, evaluation, performance investigation and PR review using tools like OpenAI Codex
-- 🎤 I'm an official Codex User Group Organiser with [Codex Community Brisbane](https://luma.com/codex-community), and (co)organizer of [Global AI The Podcast](https://globalai.live/ai-the-podcast/), [Brisbane Build Club](https://www.meetup.com/build-club-brisbane/) City Lead and a few other events
-- 👯 I’m looking to collaborate on building AI, Blazor projects and/or learning material
-- 🤔 I’m looking for help with building AI and automation projects, especially for personal
-- 💬 Ask me about agentic AI, coding agents, Azure AI Foundry, .NET, EF Core, agent evaluation, developer productivity and practical AI workflows
-- ♥️ I support many organizations, projects and developers on GitHub and [OpenCollective](https://opencollective.com/jernej-kavka)
-- 📫 How to reach me: @jernej_kavka
-- 😄 Pronouns: He/Him
-- 🐾 Created a familiar Codex pet — [petdex.crafter.run/pets/jk](https://petdex.crafter.run/pets/jk)
-- ⚡ Fun fact: Back in 2015, I created an AI agent that could make me a sandwich just to win a bet.
+## The Story Bridge at home
 
-## GitHub Stats
+[![Two desk lamps glowing pink and blue to match the lights on Brisbane’s Story Bridge](assets/story-bridge-lights.jpg)](https://github.com/jernejk/home-automation-offline-gpt)
 
-<a href='https://github.com/jernejk'>
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=jernejk&show_icons=true&count_private=true">
-    <img alt="JK's GitHub Stats" src="https://github-readme-stats-sigma-five.vercel.app/api?username=jernejk&show_icons=true&theme=dark&count_private=true">
-  </picture>
-</a>
+Could I get my lights to match Brisbane’s Story Bridge? I tried it live on stage, using a local AI model, MCP and Home Assistant.
 
-<a href='https://github.com/jernejk'>
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=jernejk&layout=compact">
-    <img alt="JK's GitHub Top Languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=jernejk&theme=dark&layout=compact">
-  </picture>
-</a>
+In the [Blazor demo](https://github.com/jernejk/home-automation-offline-gpt), try saying “I’m feeling cold” and open **AI Trace** to see which tools the model calls.
 
-## Demo people remember
+## Meet me in Brisbane
 
-<a href="https://github.com/jernejk/home-automation-offline-gpt">
-  <img src="./assets/storybridge-offline-ai-demo.jpg" alt="Offline AI home automation demo matching home lights to Story Bridge colours" width="100%" />
-</a>
+<a href="https://petdex.dev/pets/jk"><img align="right" src="assets/codex-pet-wave.gif" width="64" alt="Get my waving pixel twin on Petdex" /></a>
 
-<sub>Local/offline AI + MCP + Home Assistant, matching the Story Bridge colours live on stage.</sub>
+I co-organise [Codex Community Brisbane](https://luma.com/codex-community) and lead [Build Club Brisbane](https://www.meetup.com/build-club-brisbane/). Come along and show me what you’re building.
+
+You can also listen to [Global AI – The Podcast](https://open.spotify.com/show/5qVleSNEBd1uwRq7rU7kkQ), which I helped organise, or [adopt my Codex pet](https://petdex.dev/pets/jk).
