@@ -6,19 +6,19 @@ I’m Jernej Kavka, an AI Architect at [Avanade](https://www.avanade.com/en) in 
 
 In 2015, I built an AI agent to make me a sandwich just to win a bet. These days I build agents in .NET and test how well they can track down bugs in real code.
 
-[Blog](https://jkdev.me/) · [Talks](https://jkdev.me/speaking) · [@jernej_kavka](https://x.com/jernej_kavka) · [JK’s Arcade](https://jernejk.github.io/jk-arcade/)
+[Blog](https://jkdev.me/) · [Talks](https://jkdev.me/speaking) · [@jernej_kavka](https://x.com/jernej_kavka)
 
 ## Try my projects
 
 - [**Agent harnesses in .NET**](https://github.com/jernejk/agent-harnesses-dotnet) — Give a chatbot tools and memory, then ask it to diagnose a failing service.
-- [**EF Core Bench Lab**](https://github.com/jernejk/efcore-bench-lab) — Find out why one LINQ query makes two extra trips to the database for every customer.
+- [**JK’s Arcade**](https://jernejk.github.io/jk-arcade/) — Play the browser games I built with AI coding tools. Rebuild a postcard in [Piece by Pixel](https://jernejk.github.io/jk-arcade/piece-by-pixel/).
 - [**E-ink conference badge**](https://github.com/jernejk/eink-presenter-badge) — Wear your schedule and share your slides. Try it on a Mac before buying any hardware.
 
-## The Story Bridge at home
+## The Story Bridge on stage
 
-[![Two desk lamps glowing pink and blue to match the lights on Brisbane’s Story Bridge](assets/story-bridge-lights.jpg)](https://github.com/jernejk/home-automation-offline-gpt)
+[![JK shows a live audience how two lamps match the pink and blue lights of Brisbane’s Story Bridge](assets/story-bridge-lights.jpg)](https://github.com/jernejk/home-automation-offline-gpt)
 
-Could I get my lights to match Brisbane’s Story Bridge? I tried it live on stage, using a local AI model, MCP and Home Assistant.
+For this live demo, I used a local AI model, MCP and Home Assistant to make my lights match the colours of Brisbane’s Story Bridge.
 
 In the [Blazor demo](https://github.com/jernejk/home-automation-offline-gpt), try saying “I’m feeling cold” and open **AI Trace** to see which tools the model calls.
 
